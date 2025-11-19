@@ -1,0 +1,21 @@
+@use './variables' as *;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: $bg;
+  color: $ink;
+  font-family: ui-sans-serif, system-ui, Segoe UI, Roboto, Helvetica, Arial;
+}
+
+/* Tuning react-d3-tree visuals */
+.rd3t-node circle { fill: #9aa0aa; stroke: rgba(255,255,255,.35); }
+.rd3t-link { stroke: rgba(255,255,255,.25); }
+.rd3t-label__title { fill: #e6efff; font-weight: 600; font-size: 14px; }
+
+
+/* Animated links + node shadow */
+.rd3t-link { stroke: rgba(255,255,255,.28); stroke-width: 2px; }
+.rd3t-link path { stroke-dasharray: 6 4; animation: dash 6s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -1000; } }
+.rd3t-node circle { filter: drop-shadow(0 6px 14px rgba(0,0,0,.4)); }

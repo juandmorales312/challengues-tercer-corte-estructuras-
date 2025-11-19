@@ -1,0 +1,1 @@
+export const numbers = [10, 4, 20, 2, 8, 15, 25];

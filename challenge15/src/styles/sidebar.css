@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+.sidebar {
+  width: 260px;
+  background-color: #1e293b;
+  color: white;
+  padding: 15px;
+  overflow-y: auto;
+}
+.sidebar h2 {
+  margin-top: 0;
+  text-align: center;
+}
+.menu-item {
+  margin: 5px 0;
+  padding-left: 10px;
+}
+.menu-title {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.menu-title a {
+  text-decoration: none;
+  color: white;
+}
+.submenu {
+  margin-left: 15px;
+  border-left: 1px solid #334155;
+  padding-left: 10px;
+}
+.content {
+  flex: 1;
+  padding: 40px;
+  background: #f1f5f9;
+}

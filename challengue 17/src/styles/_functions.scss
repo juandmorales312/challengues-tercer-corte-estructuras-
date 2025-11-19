@@ -1,0 +1,3 @@
+@function clamp-size($min, $max) {
+  @return clamp($min, calc(#{$min} + (#{$max} - #{$min}) * ((100vw - 320px) / (1280 - 320))), $max);
+}

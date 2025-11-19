@@ -1,0 +1,19 @@
+@use './variables' as *;
+
+@mixin card {
+  background: $panel;
+  color: $ink;
+  border-radius: $radius;
+  padding: 16px;
+  box-shadow: $shadow;
+}
+
+@mixin button {
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: linear-gradient(135deg, $primary, $secondary);
+  color: $ink;
+  font-weight: 700;
+}
